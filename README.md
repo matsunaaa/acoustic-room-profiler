@@ -43,7 +43,7 @@ def convolve_fft(signal, ir):
 ## Installation
 
 ```bash
-git clone https://github.com/yourusername/acoustic-room-profiler.git
+git clone https://github.com/matsunaaa/acoustic-room-profiler.git
 cd acoustic-room-profiler
 pip install -r requirements.txt
 streamlit run app.py
@@ -77,3 +77,8 @@ acoustic-room-profiler/
 - Schroeder, M.R. (1965). "New Method of Measuring Reverberation Time"
 - Smith, J.O. "Mathematics of the Discrete Fourier Transform"
 - ISO 3382-1:2009 "Measurement of room acoustic parameters"
+
+## Sample irs & vocals sources:
+- https://www.openairlib.net/
+- https://www.echothief.com/
+- https://freesound.org/
